@@ -1,0 +1,17 @@
+﻿:root { --bg: #0b0b0e; --card: #14141a; --text: #ece7dc; --muted: #a39e93; --gold: #d9b26f; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.65 Georgia, "Times New Roman", serif; }
+main { max-width: 760px; margin: 0 auto; padding: 56px 24px 72px; }
+header { margin-bottom: 36px; }
+.mark { width: 44px; height: 44px; border: 1px solid var(--gold); color: var(--gold); display: grid; place-items: center;
+  transform: rotate(45deg); margin-bottom: 26px; font-size: 20px; }
+.mark span { transform: rotate(-45deg); }
+h1 { font-weight: 400; font-size: 40px; margin: 0 0 6px; letter-spacing: .5px; }
+h2 { font-weight: 400; font-size: 22px; color: var(--gold); margin: 34px 0 8px; }
+.lede { color: var(--muted); margin: 0; font-style: italic; }
+section { background: var(--card); border: 1px solid #24242c; border-radius: 12px; padding: 6px 24px 14px; margin-bottom: 14px; }
+section h2 { margin-top: 18px; }
+a { color: var(--gold); }
+code { font: 13px Consolas, monospace; background: #1d1d24; padding: 1px 5px; border-radius: 4px; }
+ul { padding-left: 20px; }
+footer { color: var(--muted); font-size: 13px; margin-top: 30px; }
